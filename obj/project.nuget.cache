@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "weRMzCSlins=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Wynte\\OneDrive\\Documents\\Coding Projects\\SPT Modding Files\\SPT Zeroing Mod\\DynamicZeroing.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Wynte\\.nuget\\packages\\netstandard.library.ref\\2.1.0\\netstandard.library.ref.2.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}

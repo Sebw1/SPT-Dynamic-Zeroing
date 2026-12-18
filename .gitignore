@@ -1,0 +1,19 @@
+
+# Generated .NET build files
+**/bin/
+**/obj/
+
+# Visual Studio and VS Code local settings
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Build output
+*.dll
+*.pdb
+
+# Local SPT installation files
+EscapeFromTarkov_Data/
+BepInEx/
+user/
